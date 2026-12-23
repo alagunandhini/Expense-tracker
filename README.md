@@ -199,6 +199,3 @@ This project helped me understand how a backend application connects API request
 
 **Alagu Nandini**
 
-Computer Science and Engineering Student
-
-Interested in Backend Development, Full Stack Development, and AI Engineering.
